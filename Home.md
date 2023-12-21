@@ -4,3 +4,4 @@ Planification des AA en dev II <br>
 * ANALYSE-3 : Spécifier le projet perso sur base de la programation par contrat<br>
 * APP-OO-1 : Adapter le projet perso en exploitant le paradigme Orienté Objet<br>
 * VALID-1 : réaliser les test unitaires sur base des spécifiactions du projet
+***
