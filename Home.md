@@ -17,7 +17,8 @@
 * DEV2-VALID<br>
 > valid-1<br>
 
-
+## Planning<br>
+* [Plannig des AA sous forme de calendrier](https://github.com/Maxion38/script--organisation-de-fichiers)<br>
 
 * PROJET-4 : Faire évoluer un projet github grâce à des push. Potentiellement le projet perso.<br>
 * CDC-1 / CDC-2 : Réaliser un cahier des charges et en tirer un texte compréhensible pour un client lambda sur base d'un projet perso comme par exemple le projet script<br>
