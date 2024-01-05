@@ -25,7 +25,7 @@ Mon travail durant l'année m'a permis de réaliser 67% des compétence basique 
 <br>
 Pour conclure, j'ai réalisé des travaux durant l'année mais je n'ai pas suffisamment bossé. Une planification tôt dans l'année est une bonne idée pour éviter de refaire ces erreurs.
 <br>
-Bongartz Maxime
-HE202224
+> Bongartz Maxime
+> HE202224
 
 ***
