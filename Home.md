@@ -22,6 +22,7 @@
 
 ## Analyse<br>
 Mon travail durant l'année m'a permis de réaliser 67% des compétence basique et 14% des compétences avancée. Ce résultat me semble un peu léger. Je comptais rendre tous les travaux restants avant le blocus, mais je me suis fait avoir par le temps et la motivation. J'ai donc réalisé tout les travaux restants pendants le blocus et remis tout à temps mais à la limite. La prochaine fois je m'organiserais mieux, si j'avais fait ce travail-ci plus tôt j'aurais eu un vision du travail à effectuer et j'aurais pu mieux m'organiser.<br>
+<br>
 Pour conclure, j'ai réalisé des travaux durant l'année mais je n'ai pas suffisamment bossé. Une planification tôt dans l'année est une bonne idée pour éviter de refaire ces erreurs.
 
 ***
