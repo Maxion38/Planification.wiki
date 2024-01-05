@@ -1,6 +1,6 @@
 # Planification en développement informatique II <br>
 ## Plan de travail - Voici toute les AA à termier :<br>
-* DEV2-PROJET<br>
+1.  DEV2-PROJET<br>
 - projet-3<br>
 - projet-4<br>
 
