@@ -9,13 +9,13 @@
 > cdc-2<br>
 
 * DEV2-ANALYSE<br>
-- analyse-3<br>
+> analyse-3<br>
 
 * DEV2-APP-OO<br>
-- app-oo-1<br>
+> app-oo-1<br>
 
 * DEV2-VALID<br>
-- valid-1<br>
+> valid-1<br>
 
 
 
