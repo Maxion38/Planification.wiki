@@ -1,5 +1,5 @@
-## Planification en développement informatique II <br>
-# Plan de travail - Voici toute les AA à termier :<br>
+# Planification en développement informatique II <br>
+## Plan de travail - Voici toute les AA à termier :<br>
 * PROJET-3<br>
 * PROJET-4<br>
 * ANALYSE-3<br>
